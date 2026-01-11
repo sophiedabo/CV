@@ -1,0 +1,1137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Webpage</title>
+<link>https://sophiedabo.github.io/CV/innovation.html</link>
+<atom:link href="https://sophiedabo.github.io/CV/innovation.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<image>
+<url>https://sophiedabo.github.io/CV/images/sdresearch.jpg</url>
+<title>Webpage</title>
+<link>https://sophiedabo.github.io/CV/innovation.html</link>
+</image>
+<generator>quarto-1.7.32</generator>
+<lastBuildDate>Sun, 11 Jan 2026 11:10:53 GMT</lastBuildDate>
+<item>
+  <title></title>
+  <link>https://sophiedabo.github.io/CV/innovation/Research/Research.html</link>
+  <description><![CDATA[ 
+
+<section id="books-4" class="level2">
+<h2 data-anchor-id="books-4">► Books (<strong>4</strong>)</h2>
+<ol reversed="">
+<li>
+<p>
+Cardot, H., Chagny, G., Cugliari-Duhalde, J., Dabo-Niang, S., Nerini, D., Roche, A., Saporta, J. (2025). <em>Analyse de données fonctionnelles / Functional Data Analysis</em>. JES, SFDS.
+</p>
+</li>
+<li>
+<p>
+Xu, J., Noor Azina Binti Ismail, N.A.B., Dabo-Niang, S., Ali Hassan, M.H., Hajiyev, A. (2024). <em>The Eighteenth International Conference on Management Science and Engineering Management</em>. Springer, Lecture Notes on Data Engineering and Communications Technologies.
+</p>
+</li>
+<li>
+<p>
+Mathematical Modeling and Study of Random or Deterministic Phenomena. Wiley. <a href="http://www.iste.co.uk/book.php?id=1601">Link</a>
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S and Ferraty, F. (2008). <em>Functional and Operatorial Statistics</em>. Springer-Verlag, New York.
+</p>
+</li>
+</ol>
+</section>
+<section id="research-papers-95" class="level2">
+<h2 data-anchor-id="research-papers-95">► Research papers (<strong>95</strong>)</h2>
+<ol reversed="">
+<li>
+<p>
+Jannin, A., Dabo-Niang, S., Dessein, A-F., et al.&nbsp;(2025). Metabolite biomarker discovery for pancreatic neuroendocrine tumors using metabolomic approach. <em>European Journal of Endocrinology</em>, 27 ; 192(4) :466-480. 10.1093/ejendo/lvaf055.
+</p>
+</li>
+<li>
+<p>
+Yap, Z.J., Pathmanathan, D.P., Dabo-Niang, S. (2025). Forecasting mortality rates with functional signatures.* ASTIN Bulletin. The Journal of the International Actuarial Association*. https ://doi.org/10.1017/asb.2024.38
+</p>
+</li>
+<li>
+<p>
+Si-Ahmed, I., Hamdad, L., Agonkoui, C., Kande, Y., Dabo-Niang, S. (2025). Principal Component Analysis of Multivariate Spatial Functional Data. <em>Big Data Research</em>. https ://doi.org/10.1016/j.bdr.2024.100504
+</p>
+</li>
+<li>
+<p>
+Moindjié, IA., Preda, C., Dabo-Niang, S. (2025). Fusion regression methods with repeated functional data. <em>Computational Statistics and Data Aanalysis</em>. https ://doi.org/10.1016/j.csda.2024.108069
+</p>
+</li>
+<li>
+<p>
+Ibrahimou, B., Sun, N., Dabo-Niang S. (2024). Assessing the multi-dimensional effects of air pollution on maternal complications and birth outcomes : A structural equation modeling approach. <em>Hygiene and Environmental Health Advances</em>. 12, 100113. https ://doi.org/10.1016/j.heha.2024.100113
+</p>
+</li>
+<li>
+<p>
+Doumun, S., Dabo-Niang, S., Zoueu, J. (2024). A Novel Unstained Blood Smears Multispectral Images Normalization for automatic and rapid diagnosis of malaria. <em>International Journal of Imaging Systems and Technology</em>. https ://doi.org/10.1002/ima.23182
+</p>
+</li>
+<li>
+<p>
+Tzung Hsuen, K. ; Pathmanathan, D. ; Otto, P. ; Dabo-Niang, S. (2024). A Markovswitching spatio-temporal ARCH model. <em>STAT</em>. https ://doi.org/10.1002/sta4.713
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S., Frévent, C (2024). Uncovering Data Across Continua : An Introduction to Functional Data Analysis. <em>AMS Notice</em>(August, 2024). https ://www.ams.org/journals/notices/202407/rnoti-p869.pdf
+</p>
+</li>
+<li>
+<p>
+Pillay, A.B., Pathmanathan, D., Dabo-Niang, S., Abu, A., Omar, H. (2024). Functional data geometric morphometrics with machine learning for craniodental shape classification in shrews. <em>Scientific Report</em> 14, 15579. https ://doi.org/10.1038/s41598-024-66246-z
+</p>
+</li>
+<li>
+<p>
+Faye, P.A., Brunel, E., Claverie, T., Manou-Abi, S., and Dabo-Niang, S. (2024). Automatic geomorphological mapping using ground truth data with coverage sampling and random forest algorithms. <em>Earth Sci Inform</em>. https ://doi.org/10.1007/s12145-024-01347-x
+</p>
+</li>
+<li>
+<p>
+Frévent, C., Ahmed,. Dabo-Niang, S., Genin, M. (2024). A shared-frailty spatial scan statistic model for time-to-event data. <em>Biometrical Journal</em>. https ://doi.org/10.1002/bimj.202300200
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S., Esteban, M-J., Guillopé, G., Martinez, C., M-F., Roy, M-F. (2024). Aspects of the gender gap in mathematics. <em>European Mathematical Society Magazine</em>. https ://euromathsoc.org/magazine/articles/178
+</p>
+</li>
+<li>
+<p>
+Kande, Y., Diogoul, N., Brehmer, P., Dabo-Niang, S,. Ngom, P., Perrot, Y. (2024). Demonstrating the relevance of spatial-functional statistical analysis in marine ecological studies : The case of environmental variations in micronektonic layers.<em>Ecological Informatics</em>, 81, https ://doi.org/10.1016/j.ecoinf.2024.102547.
+</p>
+</li>
+<li>
+<p>
+Moindjié, IA., Dabo-Niang, S., Preda, C. (2024) Classification of multivariate functional data on different domains with Partial Least Squares approaches. <em>Stat Comput</em> 34, 5. https ://doi.org/10.1007/s11222-023-10324-1
+</p>
+</li>
+<li>
+<p>
+Ahmed, M.S, Attouch, M.K, Dabo-Niang, S, Ndiaye, M. (2023). K-nearest neighbors method estimation of regression function for spatial dependent data. <em>Journal of Spatial Econometrics</em>. vol.&nbsp;4(1), 1-34. https ://doi.org/10.1007/s43071-023-00041-2
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S., Ah-Pine, J., Llop, P., Yao, A-F. (2023) Some results on statistics and functional data analysis. <em>ESAIM : Proceedings and Surveys, Journées MAS</em>, November 2023, Vol. 74, 2-18.
+</p>
+</li>
+<li>
+<p>
+Sun, N., Bursac, Z., Dryden, I. Lucchini, R., Dabo-Niang S., Ibrahimou, B. (2023). Bayesian spatiotemporal modelling for disease mapping : an application to preeclampsia and gestational diabetes in Florida, United States. <em>Environ Sci Pollut Res</em>. https ://doi.org/10.1007/s11356-023-29953-0
+</p>
+</li>
+<li>
+<p>
+Ringo, T-T, Nasini, S., Dabo-Niang S. (2023). An estimation approach for the influentialimitator diffusion. <em>Computers and Operations Research</em>, 159. https ://doi.org/10.1016/j.cor.2023.106315.
+</p>
+</li>
+<li>
+<p>
+Agonkoui, C., Dabo-Niang, S., Moussa. F-D. (2023). Multivariate Functional Principal Component Analysis for stratified data. <em>Afrika Statistika</em>. http ://dx.doi.org/10.16929/as/2022.3321.308
+</p>
+</li>
+<li>
+<p>
+Amouzay, H., Chakir, R., Dabo-Niang, S., El Ghiny, A. (2023). Structural Changes in Temperature and Precipitation in MENA Countries. <em>Earth Syst Environ</em>. https ://doi.org/10.1007/s41748-023-00344-2
+</p>
+</li>
+<li>
+<p>
+Si-Ahmed, I., Azeyou, M., Hamdad, L., Dabo-Niang, S. (2023). Functional, Multivariate Functional and Spatial PCA : Application to Covid-19 Data in the African Continent. In : <em>Laouar, M.R., Balas, V.E., Lejdel, B., Eom, S., Boudia, M.A.&nbsp;(eds) 12th International Conference on Information Systems and Advanced Technologies ICISAT 2022. ICISAT 2022</em>. Lecture Notes in Networks and Systems*, vol 624. Springer, Cham.
+</p>
+</li>
+<li>
+<p>
+Kanga, A-S., Ouagnina H., Dabo-Niang, S. (2023). On nonparametric conditional quantile estimation for non-stationary spatial processes. <em>C. R., Math., Acad. Sci. Paris</em>, 361, 847-852, https ://doi.org/10.5802/crmath.400.
+</p>
+</li>
+<li>
+<p>
+Bouka, S., Dabo-Niang, S., and Nkiet, G-M. (2023) On estimation and prediction in spatial functional linear regression model. <em>Lithuanian Mathematical Journal</em>. DOI : 10.1007/s10986-023-09586-z
+</p>
+</li>
+<li>
+<p>
+Frévent, C., Ahmed, M-S , Dabo-Niang, S., and Genin, M. (2023). Investigating spatial scan statistics for multivariate functional data. <em>Journal of Royal Statistical Society C.</em>, 72, Issue 2, May 2023, Pages 450-475, https ://doi.org/10.1093/jrsssc/qlad017.
+</p>
+</li>
+<li>
+<p>
+Tchazino, T., Dabo-Niang, S and Diop, A (2022). Tail and quantile estimation for realvalued beta-mixing spatial data. <em>Mathematical Methods of Statistics</em>. DOI : 10.3103/S1066530722040044
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S., Darwich, E., Hamdad, L., Thiam, B. (2022). Spatial Relative Risk of Upper Aerodigestive Tract Cancers Incidence in French Northern Region. <em>SN Computer Science</em>. DOI : https ://doi.org/10.1007/s42979-022-01426-0.
+</p>
+</li>
+<li>
+<p>
+C. Frévent, M.S. Ahmed, J. Soula, Z. Smida, L. Cucala, S. Dabo-Niang et M. Genin (2022). The R Package HDSpatialScan for Multivariate and Functional Spatial Scan Statistics. <em>The R Journal</em>. DOI : 10.32614/RJ-2022-045
+</p>
+</li>
+<li>
+<p>
+Kanga, A-S., Ouagnina H., Dabo-Niang, S, N’Guessan, A (2022). Asymptotic properties of nonparametric quantile estimation with spatial dependency. <em>Statistica Neerlandica</em>, 2022, DOI : 10.1111/stan.12284.
+</p>
+</li>
+<li>
+<p>
+Yacour, S., Dabo-Niang, S., El Ghini, A. (2022). Investigating Environmental Kuznets Curve for CO2 Emissions : A Cointegration Analysis for Morocco. <em>Proceedings of the Sixteenth International Conference on Management Science and Engineering Management</em>. Vol 2, 145, 506-525. Lecture Notes on Data Engineering and Communications Technologies, DOI : 10.1007/978-3-031-10385-8-36.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S., Thiam, B., Verdebout, T. (2022). Asymptotic efficiency of some nonparametric tests for location on hyperspheres. <em>Statistics and Probability Letters</em>, 188, 109524. DOI : https ://doi.org/10.1016/j.spl.2022.109524
+</p>
+</li>
+<li>
+<p>
+Kanga, S-H-A,.Hili, O., Dabo-Niang, S (2022). On Nonparametric Conditional Quantile Estimation for Non-stationary Random Fields. <em>Afrika Statistika</em>, 16 (4), 2021, 3009 - 3039. DOI : http ://dx.doi.org/10.16929/as/2021.3009.193.
+</p>
+</li>
+<li>
+<p>
+Ahmadian, B., Mbujamba, D., Gerbedoen, J-C., Kumemura, M., Fujita, H., Collard, D., Dabo-Niang, S., Lagadec, C., Tarhan, M-C (2022). Single cell classification using statistical learning on mechanical properties measured by mems tweezers. 2022 <em>IEEE 35th International Conference on Micro Electro Mechanical Systems Conference (MEMS)</em>, Tokyo, Japan, 2022, pp.&nbsp;317-320, doi : 10.1109/MEMS51670.2022.9699466.
+</p>
+</li>
+<li>
+<p>
+Gbogbo, A.Y, Kouakou, B-K, Dabo-Niang, S. Zoueu, J-T (2022). Predictive model for airborne insect abundance intercepted by a continuous wave Scheimpflug lidar in relation to meteorological parameters. <em>Ecological Informatics</em>, Vol 68. https ://doi.org/10.1016/j.ecoinf.2021.101528.
+</p>
+</li>
+<li>
+<p>
+Boumeddane, S. ; Hamdad, L. ; Haddadou, H. and Dabo-Niang, S. (2021). Dimensionality Reduction and Bandwidth Selection for Spatial Kernel Discriminant Analysis. In <em>Proceedings of the 13th International Conference on Agents and Artificial Intelligence</em> - Vol. 2 : ICAART, ISBN 978-989-758-484-8 ISSN 2184-433X, p : 278-285. DOI : 10.5220/0010269002780285
+</p>
+</li>
+<li>
+<p>
+Boumeddane, S., Hamdad, L., Dabo-Niang, S., Haddadou, H. (2021). A Kernel Discriminant Analysis for Spatially Dependent Data. <em>Distributed and Parallel Databases</em>. 39 : 583-606. https ://doi.org/10.1007/s10619-020-07309-8.
+</p>
+</li>
+<li>
+<p>
+Vandewalle, V., Preda, C., Dabo-Niang, S. (2021). Clustering spatial functional data. <em>Geostatistical Functional Data Analysis : Theory and Methods</em>. J. Mateu and R. Giraldo (Eds). John Wiley and Sons, Chichester, UK. ISBN : 978-1-119-38784-8.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S., Ternynck, C., Thiam, B. and Yao, A-F. (2021). Non-parametric statistical analysis of spatially distributed functional data. <em>Geostatistical Functional Data Analysis : Theory and Methods</em>. J. Mateu and R. Giraldo (Eds). John Wiley and Sons, Chichester, UK. ISBN : 978-1-119-38784-8.
+</p>
+</li>
+<li>
+<p>
+Ahmed, M-S., Broze, L., Dabo-Niang, S., Gharbi, Z. (2021). Regression models for spatially distributed autoregressive functional data. <em>Geostatistical Functional Data Analysis : Theory and Methods</em>. J. Mateu and R. Giraldo (Eds). John Wiley and Sons, Chichester, UK. ISBN : 978-1-119-38784-8.
+</p>
+</li>
+<li>
+<p>
+Doumun, S., Dabo-Niang, S., Zoueu, J. (2020). Detection and segmentation of erythrocytes in multispectral label-free blood smear images for automatic cell counting. <em>Journal of Spectral Imaging</em>. https ://doi.org/10.1255/jsi.2020.a10
+</p>
+</li>
+<li>
+<p>
+Adekpedjou, A., Dabo-Niang, S. (2020). Semiparametric estimation with spatially correlated recurrent events. <em>Scandinavian Journal of Statistics</em>. https ://doi.org/10.1111/sjos.12480
+</p>
+</li>
+<li>
+<p>
+Ndiaye ; M., Dabo-Niang, S., Ngom, P., Thiam, N., Fall, M., Brehmer, P. (2020). Nonparametric prediction for spatial dependent functional data : Application to demersal coastal off Senegal. <em>Mathematical Modeling and Study of Random or Deterministic Phenomena, Wiley</em>. http ://www.iste.co.uk/book.php ?id=1601
+</p>
+</li>
+<li>
+<p>
+Alaya, M-A-B., Ternynck, C., Dabo-Niang, S., Chebana, F.,Ouarda, T.B.M.J.(2020). Change point detection of flood events using a functional data framework. <em>Advances in Water Resources</em> Vol ; 137, 103522 ; https ://doi.org/10.1016/j.advwatres.2020.103522
+</p>
+</li>
+<li>
+<p>
+Ahmed, M-S., Dabo-Niang, S., Genin, M., Hassan, A.A. (2019). Partially linear spatial probit models. <em>Annals of ISUP</em>. 63, fasc.&nbsp;2-3, 2019, 71-96
+</p>
+</li>
+<li>
+<p>
+Boumeddane, S., Hamdad, L., Dabo-Niang, S., Haddadou, H. (2019). Spatial Kernel Discriminant Analysis : Applied for Hyperspectral Image Classification. <em>ICAART</em> (2), 184-191.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S., Thiam, B. (2019). Kernel regression estimation with errors-in-variables for random fields. <em>Afr. Mat</em> ; https ://doi.org/10.1007/s13370-019-00654-7
+</p>
+</li>
+<li>
+<p>
+Curceac, S., Ternynck, C., Ouarda, T.B.M.J., Chebana, F., Dabo-Niang, S. (2019). Short-term air temperature forecasting using Nonparametric Functional Data Analysis and SARMA models. <em>Environmental Modelling and Software</em> ; Vol ; 111, 394-408. DOI : 10.1016/j.envsoft.2018.09.017
+</p>
+</li>
+<li>
+<p>
+Hamdad, L., Benrabah, O., Dabo-Niang, S. (2018). Exploring spectral density estimation for spatial linear process with mixing innovations. Arab. J. Math ; https ://doi.org/10.1007/s40065-018-0227-3
+</p>
+</li>
+<li>
+<p>
+Giraldo, R., Dabo-Niang, S., Martinez, S. (2018). Statistical modeling of spatial big data : An approach from a functional data analysis perspective. <em>Statistics and Probability Letters</em> ; https ://doi.org/10.1016/j.spl.2018.02.025
+</p>
+</li>
+<li>
+<p>
+Ahmed, M.S, Attouch, M. and Dabo-Niang, S. (2017). Functional Binary Choice Models With Choice-Based Sampling. <em>Econometrics and Statistics</em> ; https ://doi.org/10.1016/j.ecosta.2017.07.001
+</p>
+</li>
+<li>
+<p>
+Amiri, A and Dabo-Niang, S. (2017). Density estimation over spatio-temporal data stream. <em>Econometrics and Statistics</em> ; https ://doi.org/10.1016/j.ecosta.2017.08.005.
+</p>
+</li>
+<li>
+<p>
+Soro, B., Hili, O., Niang, S. (2017). Asymptotic Properties of Longitudinal Weighted Averages for Strongly Mixing Data. <em>Journal of Mathematics Research</em>, 9(2), p65. doi :http ://dx.doi.org/10.5539/jmr.v9n2p65
+</p>
+</li>
+<li>
+<p>
+André, M., Dabo-Niang, S., Soubdhan, T. and Ould-Baba, H. (2016). Predictive spatiotemporal model for spatially sparse global solar radiation data. <em>Energy</em>, 111, 599-608. doi :10.1016/j.energy.2016.06.004
+</p>
+</li>
+<li>
+<p>
+Masselot, P., Dabo-Niang, S., Chebana, F. and Ouarda, T B.M.J. (2016). Streamflow forecasting using functional regression. <em>Journal of Hydrology</em>, 538C, 754-766. doi : 10.1016/j.jhydrol.2016.04.048
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S., Ternynck, C., Yao, A.-F. (2016). Nonparametric prediction in the multivariate spatial context. <em>Journal of Nonparametric Statistics</em>, 10.1080/10485252.2016.1164313.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S, Guillas, S and Ternynck, C. (2016). Efficiency in Multivariate Functional Nonparametric Models with Autoregressive Errors. <em>Journal of Multivariate Analysis</em>, 147, 168-182, doi :10.1016/j.jmva.2016.01.007
+</p>
+</li>
+<li>
+<p>
+Ternynck, C., Ali Ben Alaya, M., Chebana, F., Dabo-Niang, S., Ouarda, T. B. M. J. (2016). Streamflow hydrograph classification using functional data analysis. <em>Journal of Hydrometeorology</em>, 17(1), DOI : 10.1175/JHM-D-14-0200.1.
+</p>
+</li>
+<li>
+<p>
+Amiri, A, Dabo-Niang and Yahaya, M (2016). Non-parametric recursive density estimation for spatial data. <em>C. R., Math., Acad. Sci. Paris</em>, 354 (2), 205-210 doi :10.1016/j.crma.2015.10.010.
+</p>
+</li>
+<li>
+<p>
+Bouka, S., Dabo-Niang, S., Nkiet, G-M (2015). Non-parametric level set estimation for spatial data. <em>Advances and Application in Statistics</em>, 46 (2), 119-158.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, Ternynck, C., Yao, A.-F. (2015). A new spatial regression estimator in the multivariate context. <em>C. R., Math., Acad. Sci. Paris</em>, 353, 635-639. DOI10.1016/j.crma.2015.04.004
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S, Kaid, Z. and Laksaci, A (2015). On spatial conditional quantile estimation for a functional regressor. <em>Advances in Statistical Analysis</em>, 2, 131-160. DOI 10.1007/s10182-014-0233-5
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S., Hamdad, L., Ternynck, C., Yao, A.-F. (2014). A kernel spatial density estimation with applications to spatial clustering and Monsoon Asia Drought Atlas analysis. <em>SERRA</em>, 28, 2075-2099.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S ; Abdi, S ; Abdi, A, and Diop, A. (2014). Consistency of a nonparametric conditional mode estimator for random fields. <em>Statistical Methods and Application</em>. DOI : 10.1007/s10260-013-0239-2.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S and Yao, A-F. (2013). Spatial kernel density estimation for functional random variables. <em>Metrika</em>. 76(1) :19-52.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S, Kaid, Z. and Laksaci, A (2012). Spatial conditional quantile regression : weak consistency of a kernel estimate. <em>Revue Roum Math Pures Appl</em>, 4, 311-339.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S et Zoueu, J. (2012). Using kriging to resolve malaria-infected erythrocyte contents. <em>Journal of Microscopy</em>. DOI : 10.1111/j.1365-2818.2012.03637., 247 (3), 240- 251.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S, Kaid, Z. and Laksaci, A (2012). On spatial conditional mode estimation for a functional regressor. <em>Statistics and probability letters</em>, 82 (2012) 1413-1421.
+</p>
+</li>
+<li>
+<p>
+Chebana, F, Dabo-Niang, S and Ouarda, T. (2012). Explanatory functional flood frequency analysis. <em>Water Resources Research</em>, 48, W04514, doi :10.1029/2011WR011040.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S and Laksaci, A. (2012). Nonparametric quantile regression estimation for functional dependent data. <em>Communication in Statistics : Theory and Methods</em>. 41, 1254-1268.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S, Rachdi M and Yao, A-F. (2011). Spatial kernel regression estimation and prediction for functional random fields. <em>Far east journal of Statistics</em>. Volume 37, Issue 2, Pages 77 - 113.
+</p>
+</li>
+<li>
+<p>
+Abdi A, Abdi, S, Dabo-Niang, S and Diop, A. (2011). Asymptotic normality of a nonparametric conditional quantile estimator for random fields. <em>Advances in Decision Sciences</em>. Article ID 462157, doi :10.1155/2011/462157.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S, Kaid, Z. and Laksaci, A (2011). Sur la régression quantile pour variable explicative fonctionnelle : Cas des données spatiales. <em>C. R., Math., Acad. Sci. Paris</em>. Vol 349, 23-24, 1287-1291.
+</p>
+</li>
+<li>
+<p>
+Benrabah, O, Dabo-Niang S. et Hamdad, L. (2010). Kernel density estimation for linear processes with dependent innovations. <em>Journal of Statistics : Advances in Theory and Applications</em>, Vol 4, 1, 41-72.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S, Francq, C and Zakoian, J-M. (2010). Combining parametric and nonparametric approaches for time series prediction. <em>JASA</em>, Vol 105 (492), 1554-1565.
+</p>
+</li>
+<li>
+<p>
+Abdi A, Abdi, S, Dabo-Niang, S and Diop, A. (2010). Estimation non-paramétrique du mode conditionnel spatial. <em>C. R., Math., Acad. Sci. Paris</em>. Vol. 348 (13-14), 815-819.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S and Thiam, B. (2010). L1 consistency of a kernel estimate of spatial conditional quantile. <em>Statistics and probability letters</em>, Vol. 80 (17-18), 1447-1458.
+</p>
+</li>
+<li>
+<p>
+Abdi, S, Abdi, A, Dabo-Niang, S et Diop, A. (2010). Consistency of a nonparametric conditional quantile estimator for random fields. <em>Mathematical Methods and Statistics</em>, 2010, Vol. 19, No.&nbsp;1, 1-21.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S and Laksaci, A. (2010). Note on conditional mode estimation for functional dependent data. <em>Statistica</em>, Vol LXX (1), 83-94.
+</p>
+</li>
+<li>
+<p>
+Bensaid, N and Dabo-Niang, S. (2010). Frequency polygons for continuous random fields.<em> Stochastic Processes and Statistical Inference</em>, 13,1, 55-80.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S, Yao, A-F, Pischedda, L, Cuny, P and Gilbert, F. (2010). Spatial mode estimation for functional random fields with application to bioturbation problem. <em>Stochastic Environmental Research and Risk Assessment</em>, 24, 4, 487-497.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S and Guillas S (2010). Functional semi-parametric partially linear model with autoregressive errors. <em>Journal of multivariate analysis</em>, 101, 2, 307-315.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S and Rhomari, N (2009). Kernel regression estimate in a Banach space. <em>Journal of statistical planning and inference</em>, 139, 1421-1434.
+</p>
+</li>
+<li>
+<p>
+Basse, M, Dabo-Niang, S and Diop, A (2008). Kernel density estimation for functional random fields. <em>Pub. Inst. Stat. Univ. Paris</em>, LII, 1-2, 91-108.
+</p>
+</li>
+<li>
+<p>
+Deru, X., Champarnaud, L., Dabo, S., and Florent, G. (2007). Chronology, ceramics and statistics, <em>Proceedings of the Congress of Langres</em>, SFECAG, 49-60.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S and Laksaci, A (2007). Non-parametric conditional mode estimate with explanatory functional variable. Pub. Inst. Stat. Univ. LI, 3, 27-42.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S and Yao, A-F (2007). Spatial kernel regression estimation. <em>Mathematical Methods of Statistics</em>, Vol 16, No 4, 1-20.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S. and Laksaci, A. (2007). Estimation of non-parametric conditional mode for explanatory functional variable. <em>C.R., Math., Acad. Sci. Paris</em>, 344, 49-52.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S., Ferraty, F. and Vieu, P. (2007). On the using of modal curves for radar waveforms classification. <em>Computational statistics and data analysis</em>, Vol 51, 4878-4890.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S., Ferraty, F. and Vieu, P. (2006). Mode estimation for functional random variable and its application for curves classification. µFar East Journal of Theoretical Statistics*. Vol 18, No.&nbsp;1 (2006), pp 93 - 119.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S, Ferraty, F and Vieu, P. (2004). Nonparametric unsupervised classification of satellite wave altimeter forms. In <em>Proceedings in Computational Statistics</em>, Ed, J, Antoch, Physica-Verlag, Heidelberg New-York, p : 879-886.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S ; Ferraty, F and Vieu, P. (2004). Mode estimation in a functional space. <em>C.R.Acad. Sci. Paris, Ser I</em>. 339, 659-662.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S. (2004). Kernel density estimator in an infinite dimensional space with a rate of convergence in the case of diffusion process. <em>Applied Mathematical Letters</em>, Vol 17, 4, p : 381-386.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S. (2004). Density estimation by orthogonal series in an infinite dimensional space : Application to processes of diffusion type. <em>Journal of Nonparametric Statistics</em>, Vol 16, 1-2, p : 171-186.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S. (2003). Density estimation in a separable metric space. <em>Pub. Inst. Stat. Univ. Paris</em>, Vol. XXXXVII, fasc.&nbsp;1-2, 3-21.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S and Rhomari, N. (2003). Non-parametric estimation of regression with explanatory variable in a metric space. <em>C.R.Acad. Sci. Paris, Ser I</em>. 336, 75-80.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S. (2002). Estimation of probability density in infinite dimension : Application to diffusion processes. <em>C.R.Acad. Sci. Paris, Ser I</em>.334, 213-216.
+</p>
+</li>
+</ol>
+</section>
+<section id="articles-under-revision-or-submitted-3" class="level2">
+<h2 data-anchor-id="articles-under-revision-or-submitted-3">► Articles under revision or submitted (<strong>3</strong>)</h2>
+<ol reversed="">
+<li>
+<p>
+Nasini, S., Erdemlioglu, D., Ding, H., Dabo-Niang, S. (2024). Retrospective Bayesian Estimation for Multinational Pandemic Outbreaks.
+</p>
+</li>
+<li>
+<p>
+Pathmanathan, D., Dabo-Mbenard, I., Tzung Hsuen, K.,Hassan, A.A. and Dabo-Niang, S. (2024). Functional space time series forecasting and application to age-specific mortality rates.
+</p>
+</li>
+<li>
+<p>
+BenSaber, A., Dabo-Niang, S., Karoui, A. (2024). Multivariate nonparametric regression by least squares Jacobi polynomials approximations.
+</p>
+</li>
+</ol>
+</section>
+<section id="some-works-in-progress-3" class="level2">
+<h2 data-anchor-id="some-works-in-progress-3">► Some works in progress (<strong>3</strong>)</h2>
+<ol reversed="">
+<li>
+<p>
+Cheok, M., Dabo-Niang, S., Nasini, S., Thiam, B. (2024). Integrated AI-based pharmacodynamic modelling for pediatric acute myeloid leukemia.
+</p>
+</li>
+<li>
+<p>
+Ahmadian, Agonkoui, C., Dabo-Niang, I-M, B.,Collard, D., Tarhan, M-C., Dabo-Niang, S (2024). Single cell classification for cancer cell identification.
+</p>
+</li>
+<li>
+<p>
+Dabo-Niang, S., El Ghini, A. and Yacour, S. (2023). Spatial-temporal analysis of impact of economic growth on the environment in Africa.
+</p>
+</li>
+</ol>
+</section>
+<section id="softwares-1" class="level2">
+<h2 data-anchor-id="softwares-1">► Softwares (<strong>1</strong>)</h2>
+<ol reversed="">
+<li>
+<p>
+Frévent, C., Ahmed, M-S, Soula, J., Smida, Z., Cucala, L., Dabo-Niang, S., Genin, M. (2021). Multivariate and Functional Spatial Scan Statistics. R Package. <a href="https://cran.r-project.org/web/packages/HDSpatialScan/index.html">HDSpatialScan</a>
+</p>
+</li>
+</ol>
+</section>
+<section id="research-projects" class="level2">
+<h2 data-anchor-id="research-projects">► Research projects</h2>
+<p>◉ Member of projects developed within the framework of the SIRIC Lille Nord de France.</p>
+<ol type="1">
+<li>2011 - 2015 : New risk factors for cancers of the upper aerodigestive tract in the Nord-Pas de Calais region.</li>
+</ol>
+<p>Budget : 126.940 euros. Financing: CPER.</p>
+<ol start="2" type="1">
+<li>2011 - 2014 : Determinants of the consultation time in cancers of the upper digestive tract (DEREDIA).</li>
+</ol>
+<p>Budget : 305.435 euros. Funding: National Cancer Institute.</p>
+<p>◉ 2015 - 2017 : Principal Investigator (PI) “Determination of recurrence factors of digestive cancers”. Funding: SIRIC Lille Nord de France, University of Lille, Northern League Against Cancer.</p>
+<p>Budget : 50.000 euros.</p>
+<p>◉ 2011 - 2012 : Principal Investigator (PI) on the French side of the project “Study of hydrological variables in the framework of the analysis of functional data (EVHADF)”.</p>
+<p>Total budget (French and Quebec): 23.264 euros. Funding: CPCFQ (Franco-Québécois Cooperation).</p>
+<p>◉ 2009 - 2011 : Member of the project: “Dynamics of the Economy of Art and Culture (DEAC)”</p>
+<p>Budget : 30.000 euros. Financing CPER.</p>
+<p>◉ 2010 - 2012 : Member of the project: “Socio-economic mapping of live performance”.</p>
+<p>Budget : 34.951 euros. Funding : Ministry of Culture.</p>
+<p>◉ 2013 - 2015 : Principal Investigator (PI) on the French side of the project “Modeling and hydrological forecasting with functional approaches, the cases of Quebec and France (MPHAQF)”.</p>
+<p>Total budget (French and Québécois) : 28.130 euros. Funding : CPCFQ (Franco-Québécois Cooperation).</p>
+<p>◉ January 2015 : Member of the Simerge Project http: //mistis.inrialpes.fr/simerge/.</p>
+<p>◉ 2018 - 2021 : Member of the project “Role of socioeconomic and environmental inequalities in gastroesophageal cancers”.</p>
+<p>Total budget : 300.000 euros. Submitted.</p>
+<p>◉ PI of the industrial project with the company “Semences de France”.</p>
+<p>Budget : 9.114 euros.</p>
+<p>◉ 2018 - 2021 : PI of the French side of the Franco-Marocco project on “Economic Growth and Environmental Impacts”. Funding : Moroccan and French governments.</p>
+<p>Budget : 12.000 euros.</p>
+<p>◉ 2019 - 2021 : Member of the project ” Role of socioeconomic and environmental inequalities in gastro- esophageal cancers”.</p>
+<p>Budget : 300.000 euros.</p>
+<p>◉ 2021 - 2023 : Co-PI of the project “Impact du contexte pand ́emique de COVID-19 sur les conduites suicidaires et leur prise en charge”.</p>
+<p>Budget : 439.088 euros.</p>
+<p>◉ 2021 - 2024 : PI of the project ” PATH (PArcours paTient en milieu Hospitalier)” between INRIA and CHU of Lille.</p>
+<p>Budget : 150.000 euros.</p>
+<p>◉ 2021 - 2022 : PI of the project ” Projet interactif de visualisation des indicateurs de suivi du SCoT de Lille Métropole”, 2021.</p>
+<p>Budget : 12.825 euros.</p>
+<p>◉ 2022 - 2024 : Co-PI of the ANR project CYTOMEMS “Smart MEMS Instrumentation for Biophysical flow Cytometry with Statistical Learning”.</p>
+<p>Budget : 545.608 euros.</p>
+<p>◉ 2024 - 2027 : Co-PI of INCA project “Role of calcium signaling in acute myeloid leukemia and the immunological synapse”.</p>
+<p>Budget : 594.891 euros.</p>
+<p>◉ 2024 - 2028 : Member of EN-HOPE SMART4CBT, SIRIC project “East North-Hematology Oncology PEdiatric consortium offering a research program of Social sciences, Microenvironment and multiomics Analyses in RadioTherapy resistance For Children Brain Tumors”.</p>
+<p>Budget : 3.000 K-euros.</p>
+<p>◉ 2023 - 2024 : PI of the PHC Ulysses project “Ireland and France Need Healthier Air for healthier Lungs-the Evidence”; between University College Dublin and University of Lille.</p>
+<p>Budget : 5k euros.</p>
+<p>◉ 2024 - 2025 : PI of the Programme Hubert Curien “Estimation with preliminary test, penalization in high dimension with applications”; between University Libre of Brussels and University of Lille.</p>
+<p>Budget : 3k euros.</p>
+<p>◉ 2024 - 2027 : PI of France-Afrique Network for Mathematics of Sustainable Planet Earth (FANE- MATH-PE).</p>
+<p>Budget : 300k euros.</p>
+
+
+</section>
+ ]]></description>
+  <guid>https://sophiedabo.github.io/CV/innovation/Research/Research.html</guid>
+  <pubDate>Sun, 11 Jan 2026 11:10:53 GMT</pubDate>
+  <media:content url="https://sophiedabo.github.io/CV/images/research.png" medium="image" type="image/png" height="96" width="144"/>
+</item>
+<item>
+  <title></title>
+  <link>https://sophiedabo.github.io/CV/innovation/Background/background.html</link>
+  <description><![CDATA[ 
+
+<section id="academic-background" class="level2">
+<h2 data-anchor-id="academic-background">► Academic background</h2>
+<p>◉ 1996 : DEUG in mathematics from Gaston Berger University (Sénégal)</p>
+<p>◉ 1997 : B.S in Applied Mathematics University Paris 5</p>
+<p>◉ 1998 : B.S Applied Mathematics from Paris Descartes University</p>
+<p>B.S MST ISASH (Master of Science and technology, Computer Science and Statistics Applied to Human Sciences), from University Paris 5</p>
+<p>◉ 1999 : Master in Statistics from Paris 6 University (Pierre et Marie Curie)</p>
+<p>◉ 2002 : PhD in Applied Mathematics, speciality Statistics, Pierre and Marie-Curie University (Paris 6), December 16, 2002.</p>
+<p><em>Advisor : Denis Bosq. Funding : CREST (Research Center in Ecomomics and Statistics)-Paris</em></p>
+<p>◉ 2009 : HDR (Tenure), University Charles De Gaulle University (Lille 3), November 25, 2009</p>
+</section>
+<section id="responsabilities" class="level2">
+<h2 data-anchor-id="responsabilities">► Responsabilities</h2>
+<p>◉ Vice-president of CIMPA (International Center for Pure and Applied Mathematics), January 2025-</p>
+<p>◉ Chair of Mathematical Statistics theme of Encyclopedia of SCIENCES, December 2023- to present</p>
+<p>◉ Member of Scientific Committee, ICMS (International Centre for Mathematical Sciences) Mathematics for Humanity, 2023-to present</p>
+<p>◉ Chair of Career Development Committee of PASRC (Pan-African Scientific Research Council), 2021-.</p>
+<p>◉ Vice-president of Executive Committee of PASRC (Pan-African Scientific Research Council), 2021-.</p>
+<p>◉ Chair of EMS-CDC (European Mathematical Society, Committee for Developing Countries), 2019-2022.</p>
+<p>◉ Member of the scientific committee of APSA (Association pour la promotion scientifique de l’Afrique) Award, 2019-.</p>
+<p>◉ Member of the scientific committee of Ibni Oumar Mahamat Saleh (Association pour la promotion scientifique de l’Afrique) Award, 2019-.</p>
+<p>◉ Co-responsible of the website of AFRIMATH (Afrique France Réseau International en Mathématiques), 2021-.</p>
+<p>◉ Member of CIMPA (International Center for Pure and Applied Mathematics) : October 2016-</p>
+<p>◉ Member of the EMS-CDC (European Mathematical Society, Committee for Developing Countries) : 2017-.</p>
+<p>◉ Vice-Chair of EMS-CDC : 2018-2019.</p>
+<p>◉ Member of Diversity committee of IMU (International Mathematical Union), 2020-</p>
+<p>◉ Member of the executive committee of CIMPA : 2018-</p>
+<p>◉ Member of the director committee of ONCOLILLE (multidisciplinary Cancer Research Center) : 2019-</p>
+<p>◉ Head of the MéQAME axis at the LEM laboratory, UMR 9221, March 2015-2019</p>
+<p>◉ Director of the EQUIPPE laboratory on Lille 3 : October 2010-March 2015</p>
+<p>◉ Head of the MIASHS multi-disciplinary bachelor’s degree in Mathematics : 2009-2014</p>
+<p>◉ Head of the MIASHS master’s degree, 2015-2023.</p>
+<p>◉ Elected member of the board of the UFR MIME (Mathematics, Computer Science, Management and Economics) from 2005-2009, 2014-2019.</p>
+<p>◉ Member of the Strategic Committee for International Relations of the University of Lille 3, 2010-2016.</p>
+<p>◉ Member of the working group in charge of campus life at the University of Lille, when merging the three Lille universities (Lille 1, Lille 2 and Lille 3) in 2011. I was in charge of the improvement of the reception and accommodation of foreign students and teacherresearchers in Lille.</p>
+<p>◉ Associate editor of Revista Colombiana de Estadistica, 2015-</p>
+<p>◉ Associate editor of Journal of Statistical Modeling and Analytics, 2020-</p>
+<p>◉ Associate editor of Journal of Nonparametrics Statistics, 2021-</p>
+<p>◉ Associate editor of Afrika Matematika, 2023-</p>
+<p>◉ Chair of Mathematical Statistics theme of Encyclopedia of SCIENCES, December 2023-</p>
+<p>◉ Reviewer for journals : Statistical Inference for Stochastic Processes, Computational Statistics and Data Analysis, Statistics, Journal Afrika Statistika, Journal of Multivariate Analysis, Journal of Nonparametric statistics, Annales de l’ISUP, Electronic journal of statistics, Metika, Annals of Statistics, … .</p>
+<p>◉ AERES (National French Universities Evaluation Agency) expert (2012-2013)</p>
+<p>◉ HCERES (National French Universities Evaluation Agency) expert (evaluations 2019- 2020, 2020-2021, vagues A and B)</p>
+<p>◉ Expert for evaluation of l’OREAL-UNESCO “Womens in Science” Awards, since 2014.</p>
+<p>◉ I set up in 2014 a group “Mathematicians of the African diaspora” within the association “Women and Maths” (http ://www.femmes-et-maths.fr) of France in order to help African young people to access higher studies in sciences.</p>
+<p>◉ I coordinated in 2010 (with the help of the international office of University Lille 3) the working group on the agreement between the three Lille universities (Lille 1, Lille 2 and Lille 3) and University Gaston Berger, Senegal.</p>
+<p>◉ I have set up the project of a double master’s degree in Applied Mathematics and Computer Science between the University of Cheikh Anta Diop (Senegal) and University Lille 3. This diploma started in 2017.</p>
+<p>◉ Member of the international ERCIM Computational and Methodological Statistics, Working Group</p>
+<p>◉ Member of the international ERCIM specialized Team on Functional Data Analysis</p>
+<p>◉ Member of IRN (International Research Network of CNRS) AFRIMath</p>
+<p>◉ Member of the Biomathematics network 3MC</p>
+
+
+</section>
+ ]]></description>
+  <guid>https://sophiedabo.github.io/CV/innovation/Background/background.html</guid>
+  <pubDate>Sun, 11 Jan 2026 11:10:53 GMT</pubDate>
+  <media:content url="https://sophiedabo.github.io/CV/images/experience.png" medium="image" type="image/png" height="96" width="144"/>
+</item>
+<item>
+  <title></title>
+  <link>https://sophiedabo.github.io/CV/innovation/Teaching/Teaching.html</link>
+  <description><![CDATA[ 
+<p>My teaching activities at Lille 3 and university of Lille concern both theoretical and applied lectures (mathematical statistics, multivariate data analysis, analyses of Big Data, probability, spatial statistics, econometrics, software learning SAS, R, …) as well as supervision of master theses and follow-up of internships in companies. These lectures are given to all levels, ranging from from first year to PhD and are taught to students in applied mathematics and students in economics and management.</p>
+<p>◉ Multivariate Statistics; third year of B.S MIASHS at Lille 3.</p>
+<p>Program : Random Vectors, Gaussian Random Vectors,</p>
+<p>Multivariate Data Analysis (PCA, CA, Classification), …</p>
+<p>◉ Statistical softwares; second year of master MIASHS at Lille 3.</p>
+<p>Program : descriptive statistics, linear regression, variance analysis, data analysis, multivariate Data analysis with R, SAS,…</p>
+<p>◉ Spatial Statistics, master (second year) MIASHS.</p>
+<p>Program : Introduction to spatial statistics, geo-statistics, spatial econometrics, …</p>
+<p>◉ Non-parametric Statistics, master (second year) MIASHS</p>
+<p>Program : Density and regression estimators by kernel, projection, splines,…</p>
+<p>◉ Mathematics, first year of B.S MIASHS.</p>
+<p>Program : Integration, function of one, two variables, …</p>
+<p>◉ Econometrics, master (second year) economics.</p>
+<p>Program : Risk Management, logit, probit models, …</p>
+
+
+ ]]></description>
+  <guid>https://sophiedabo.github.io/CV/innovation/Teaching/Teaching.html</guid>
+  <pubDate>Sun, 11 Jan 2026 11:10:53 GMT</pubDate>
+  <media:content url="https://sophiedabo.github.io/CV/images/teaching.png" medium="image" type="image/png" height="96" width="144"/>
+</item>
+<item>
+  <title></title>
+  <link>https://sophiedabo.github.io/CV/innovation/Supervision/Supervision.html</link>
+  <description><![CDATA[ 
+
+<section id="defended-phds-20" class="level2">
+<h2 data-anchor-id="defended-phds-20">► Defended PhDs (<strong>20</strong>)</h2>
+<ol reversed="">
+<li>
+<p>
+<strong>2021–2024</strong>: Khoo Tzung Hsuen — PhD co-supervised with Dharini Pathmanathan (Universiti Malaya, Malaysia). Global stock-market co-movement and portfolio optimization using functional data clustering. Two articles published; Postdoc at OncoLille, Lille (from May 2025).
+</p>
+</li>
+<li>
+<p>
+<strong>2020–2024</strong>: Christelle Ogonkoui — PhD co-supervised with Freedath Moussa (IMSP, Benin). Biostatistical modeling and applications to oncology. IMU Breakout Fellowship; two articles published; Postdoc at Inria Lille.
+</p>
+</li>
+<li>
+<p>
+<strong>2020–2023</strong>: Yoba Kandé — PhD under joint supervision (co-tutelle, 50%) with Patrice Brehmer (IRD, Senegal). Environmental spatial analyses using nonparametric functional approaches. Two articles published; Teaching and Research Fellow at Oniris, Nantes.
+</p>
+</li>
+<li>
+<p>
+<strong>2020–2023</strong>: Issam Moindjé — INSERM–INRIA PhD, co-supervised (50%) with Cristian Preda, Fabrice Vallois and Mahdi Mahmoudzadeh. Functional data analysis for biomarker identification in EEG and MEG. Two articles published; Postdoc at UQAM, Montreal.
+</p>
+</li>
+<li>
+<p>
+<strong>2021–2022</strong>: Camille Frévent — PhD co-supervised with Michael Genin and Mohamed Lemdani (Lille). Scan statistics for longitudinal spatial and survival data. Two articles published and one R package; Associate Professor (MCF) in Lille.
+</p>
+</li>
+<li>
+<p>
+<strong>2018–2022</strong>: Salsabil Yacour — PhD co-supervised with Ahmed El Ghini (Morocco). Economic growth and environmental impacts: empirical evidence from Morocco. One article published.
+</p>
+</li>
+<li>
+<p>
+<strong>2018–2021</strong>: Solange Doumun — PhD under joint supervision (co-tutelle, 50%) with Jérémie Zoueu (Côte d’Ivoire). Performance evaluation and development of multispectral image analysis strategies for rapid malaria diagnosis. Two articles published; Associate Professor (MCF) in Côte d’Ivoire.
+</p>
+</li>
+<li>
+<p>
+<strong>2018–2021</strong>: Alaa Ali Hassan — PhD co-supervised with Dharini (Malaysia). Statistical modeling of large-scale spatial data and applications in health; Engineer in Quebec, Canada.
+</p>
+</li>
+<li>
+<p>
+<strong>2020</strong>: Mamadou Ndiaye — PhD under joint supervision (co-tutelle, 50%) with Senegal. One article published in 2020; Researcher at ISFA, Senegal.
+</p>
+</li>
+<li>
+<p>
+<strong>2019</strong>: Zied Gharbi — PhD under joint supervision (co-tutelle, 50%) with Tunisia. One article published; Teaching and Research Assistant (ATER) in Lyon.
+</p>
+</li>
+<li>
+<p>
+<strong>2017</strong>: Mohamed-Salem Ahmed — PhD co-supervised (50%). Three articles published between 2017 and 2021; Researcher at Lille University Hospital (URL Metrics) and at Alicante company.
+</p>
+</li>
+<li>
+<p>
+<strong>2017</strong>: Emad Drwesh — PhD co-supervised (50%). One article published; Data Scientist at ENERIS.
+</p>
+</li>
+<li>
+<p>
+<strong>2016</strong>: Mohamed Yahaya — PhD co-supervised (50%), in collaboration with the University of the Comoros. One article published in 2016; Assistant Lecturer at the University of the Comoros.
+</p>
+</li>
+<li>
+<p>
+<strong>2015</strong>: Aladji Bassene — PhD under joint supervision (co-tutelle, 50%) with Gaston Berger University (UGB), Senegal; Engineer at Capgemini, Lille.
+</p>
+</li>
+<li>
+<p>
+<strong>2015</strong>: Stéphane Bouka — PhD under joint supervision (co-tutelle, 50%) with Gabon. Two articles published; Associate Professor (MCF) at the University of Franceville, Gabon.
+</p>
+</li>
+<li>
+<p>
+<strong>2014</strong>: Leila Hamdad — PhD co-supervised (40%). Four articles published between 2014 and 2019; Professor at the National Higher School of Computer Science, Algeria.
+</p>
+</li>
+<li>
+<p>
+<strong>2014</strong>: Camille Ternynck — PhD co-supervised (50%). Eight articles published; Research Engineer at Lille University Hospital (CHRU de Lille).
+</p>
+</li>
+<li>
+<p>
+<strong>2012</strong>: Zoulikha Kaid — PhD under joint supervision (co-tutelle, 50%). Four articles published based on the thesis work between 2011 and 2015; Associate Professor (MCF) at the University of Sidi Bel Abbès, Algeria.
+</p>
+</li>
+<li>
+<p>
+<strong>2015</strong>: Sidi Ali Ould Abdi — PhD co-supervised (50%). Four articles published based on the thesis work in 2010 and 2014; Associate Professor (MCF) at the Faculty of Science and Technology, University of Nouakchott, Mauritania.
+</p>
+</li>
+<li>
+<p>
+<strong>2007–2010</strong>: Ahmedoune Ould Abdi — PhD co-supervised (50%). 4 articles published based on the thesis work between 2010 and 2014; Associate Professor (MCF) at the Higher School of Accounting and Business Administration and Coordinator of the Higher Education Quality Authority, Nouakchott, Mauritania.
+</p>
+</li>
+</ol>
+</section>
+<section id="current-phds-3" class="level2">
+<h2 data-anchor-id="current-phds-3">► Current PhDs (<strong>3</strong>)</h2>
+<ol reversed="">
+<li>
+<p>
+<strong>2025–</strong>: Cécile Verrier — PhD funded by the CNRS FANE-MATH-PE Chair, co-supervised with Vanessa Dehault (CANTHER) and Alexandre Poulain (LPP). <em>Title:</em> Mathematical modeling of the effect of senescence on cancer progression.
+</p>
+</li>
+<li>
+<p>
+<strong>2024–</strong>: Léoncie Abizeyimana — PhD funded by the AIMS network in connection with the FANE-MATH-PE project, co-supervised with Patrick Tchepmo (NWU) and Meyling (Inserm, Lille). <em>Title:</em> Mathematical and AI/ML approaches in oncology.
+</p>
+</li>
+<li>
+<p>
+<strong>2023–</strong>: Clara Dubois — CIFRE PhD co-supervised with Alexander Dujardin (Central Lille) and HORIBA. <em>Title:</em> Raman spectroscopy and artificial intelligence for chemical synthesis.
+</p>
+</li>
+</ol>
+</section>
+<section id="phd-referee-36" class="level2">
+<h2 data-anchor-id="phd-referee-36">► PhD referee (<strong>36</strong>)</h2>
+<ol reversed="">
+<li>
+<p>
+<strong>September, 6, 2019</strong> : Referee and Jury member of Josephine M. Erhi B Leik’s thesis in the University of Compiegne
+</p>
+</li>
+<li>
+<p>
+<strong>September, 18, 2019</strong> : Referee and Jury member of Djihad Benelmadani’s thesis in the University of Grenoble
+</p>
+</li>
+<li>
+<p>
+<strong>September, 11, 2019</strong> : Jury member of Aya Dadouki’s thesis in the University of Lille
+</p>
+</li>
+<li>
+<p>
+<strong>September, 10, 2019</strong> : Jury member of Maxime Baelde’s thesis
+</p>
+</li>
+<li>
+<p>
+<strong>June, 7, 2019</strong> : Referee and jury member of the Badiassiatta theater Don Bosco Diatta
+</p>
+</li>
+<li>
+<p>
+<strong>June, 3, 2019</strong> : President of the jury of Annabelle Glaize’s thesis in the University of Lille
+</p>
+</li>
+<li>
+<p>
+<strong>June, 6, 2019</strong> : Referee and member of Younes Ousmane’s thesis in Caddi Ayad University
+</p>
+</li>
+<li>
+<p>
+<strong>May, 21, 2019</strong> : President of the jury of Hajer Khlai fi’s thesis in the University of Compiegne
+</p>
+</li>
+<li>
+<p>
+<strong>December 11, 2018</strong> : Referee and jury member of Papa Ousmane Cissa’s thesis in the University of Paris 1 and Gaston Bergr (Senegal)
+</p>
+</li>
+<li>
+<p>
+<strong>December, 6, 2017</strong> : Referee and member of Larbi Ait Hennani’s HDR in the University of the Littoral coute-d’opale
+</p>
+</li>
+<li>
+<p>
+<strong>Ocotber, 28, 2017 (Gabon)</strong> : President of the jury of Alban Mbinan Mbina’s thesis in the University of FranceVille (Gabon) and in the University of Lille 1
+</p>
+</li>
+<li>
+<p>
+<strong>September, 5, 2017</strong> : Referee and jury member of Rim Ben Elouefi’s thesis in the INSA of Rennes
+</p>
+</li>
+<li>
+<p>
+<strong>March, 13, 2017</strong> : Member of the jury of Hiba Alawieh’s thesis in the University of Lille 1, March 13, 2017
+</p>
+</li>
+<li>
+<p>
+<strong>May, 27, 2016</strong> : Referee and jury member of Martha Patricia Bohorquez Castaneda’s thesis in the Public University of Bogotà
+</p>
+</li>
+<li>
+<p>
+<strong>March, 13, 2016</strong> : Referee of Sonia Griche’s HDR in the University of Setif
+</p>
+</li>
+<li>
+<p>
+<strong>May, 10, 2016</strong> : Referee and jury member of Giuliana Galli Carminati’s thesis in Grenoble
+</p>
+</li>
+<li>
+<p>
+<strong>March, 18, 2016</strong> : Referee and jury member of Youssou Ciss’s thesis in Senegal, University Gaston Berger
+</p>
+</li>
+<li>
+<p>
+<strong>Janurary, 19, 2016</strong> : Jury member of the thesis of Zahraa Salloum in the University of Lyon 2
+</p>
+</li>
+<li>
+<p>
+<strong>December, 17, 2015</strong> : Referee of the HDR of Said Attoui in the University of Oran
+</p>
+</li>
+<li>
+<p>
+<strong>May 2015</strong> : Referee and jury memeber of the thesis of Mostafe Tahmasebiin the University of Grenoble
+</p>
+</li>
+<li>
+<p>
+<strong>December, 8, 2015</strong> : Referee and jury member of Abdoulaye Faye’s thesis in Clermont-Ferrand, Blaise Pascal University
+</p>
+</li>
+<li>
+<p>
+<strong>November, 16, 2015</strong> : Referee and jury member of Sobom’s thesis Matthieu Somé in University Franche Comté
+</p>
+</li>
+<li>
+<p>
+<strong>October, 1, 2015</strong> : President of the jury of Hassan Maatouk’s thesis in Ecole des Mines de St-Etienne
+</p>
+</li>
+<li>
+<p>
+<strong>December 2014</strong> : Referee and jury member of Abdourahmane Diallo’s thesis in France, Marseille
+</p>
+</li>
+<li>
+<p>
+<strong>April 2014</strong> : Referee and jury member of Tamaro Johng-Ay’s thesis in France, Pau
+</p>
+</li>
+<li>
+<p>
+<strong>March 2014</strong> : Referee of the thesis of Mohamed Badaoui in Morocco, Oujda
+</p>
+</li>
+<li>
+<p>
+<strong>December 2013</strong> : Referee and jury member of Van Ly Tran’s thesis in France, Orleans
+</p>
+</li>
+<li>
+<p>
+<strong>June 2013</strong> : Referee and jury member of Ibrahim Sidi Zakari’s thesis in Morocco, Marrakech
+</p>
+</li>
+<li>
+<p>
+<strong>May 2013</strong> : Referee and jury member of Karima Kimouche’s thesis in Algeria, Constantine
+</p>
+</li>
+<li>
+<p>
+<strong>March 2013</strong> : Referee and jury member of Aubin N’Dri’s thesis in Côte d’ivoire, Abidjan
+</p>
+</li>
+<li>
+<p>
+<strong>November 2012</strong> : President of the jury of the thesis of Ada Diop in France, La Rochelle
+</p>
+</li>
+<li>
+<p>
+<strong>November 2012</strong> : Referee and jury member of Julie Mintsa Mi Ondo’s thesis in France, Grenoble
+</p>
+</li>
+<li>
+<p>
+<strong>March, 23, 2010</strong> : Referee and member of the jury of the thesis of Abdallah Bacar ELAMINE in France, Montpellier
+</p>
+</li>
+<li>
+<p>
+<strong>Mai 2009</strong> : Referee of the thesis of Amine Niang in Senegal
+</p>
+</li>
+<li>
+<p>
+<strong>March 2009</strong> : Referee and jury member of Claudie banlieu’s in Canada, Quebec
+</p>
+</li>
+<li>
+<p>
+<strong>Janurary 2007</strong> : Referee and jury member of Jorge Barriento’s thesis in Spain, Alicante
+</p>
+</li>
+</ol>
+</section>
+<section id="hdr-garant-2" class="level2">
+<h2 data-anchor-id="hdr-garant-2">► HDR garant (<strong>2</strong>)</h2>
+<ol reversed="">
+<li>
+<p>
+<strong>October 2018</strong>: HDR guarantor for Amir Aboubacar.
+</p>
+</li>
+<li>
+<p>
+<strong>June 10, 2021</strong>: HDR guarantor for Stefano Nasini.
+</p>
+</li>
+</ol>
+</section>
+<section id="co-supervision-14" class="level2">
+<h2 data-anchor-id="co-supervision-14">► Co-supervision (<strong>14</strong>)</h2>
+<ol reversed="">
+<li>
+<p>
+<strong>Alaa Ali Ayad (2018-2021).</strong> Title: Statistical modeling of large spatial data and its applications in health. Defended on the 4th of December, 2021.
+</p>
+</li>
+<li>
+<p>
+<strong>Solange Doumun (2018-2021).</strong> Title: Performance evaluation and contribution to the development of multispectral image analysis strategies for aid in the automatic and rapid diagnosis of malaria. Defended on the 9th of July, 2021.
+</p>
+</li>
+<li>
+<p>
+<strong>Mamadou Ndiaye (2015-2020).</strong> Title: Contributions to modelisation of spatial functional ata. Applications. Defended on the 26th of November, 2020.
+</p>
+</li>
+<li>
+<p>
+<strong>Zied Gharbi (2015-2019).</strong> Title : Contribution to econometrics patial modeling. Defended on the 24th of June, 2019. Universities of Tunis and Lille.
+</p>
+</li>
+<li>
+<p>
+<strong>Mohamed-Salem Ahmed (2014-2017).</strong> Title : Contribution to spatial statistics and the analysis of functional data. Defended on 12th of December 2017. University of Lille
+</p>
+</li>
+<li>
+<p>
+<strong>Emad Drwesh (2012-2017).</strong> Title : Spatial statistics in discrete-choice models, application to UADT cancers in northern France. Defended on the 11th of December 2017. University of Lille.
+</p>
+</li>
+<li>
+<p>
+<strong>Mohamed Yahaya (2012-2016).</strong> Title : Sequential methods and their applications to the prediction of spatial data. Defended on the 15th of December 2016. Universities of Comoros and Lille 3.
+</p>
+</li>
+<li>
+<p>
+<strong>Aladji Bassene (2011-2016).</strong> Title : Contribution to spatial modeling of extreme events. Defended on May 6, 2016. Universities Gaston Berger, Senegal and Lille 3.
+</p>
+</li>
+<li>
+<p>
+<strong>Stephane Bouka (2012-2015).</strong> Title : Modeling Spatially Dependent Data : Tests and Regression Models. Defended on December 21, 2015. Universities Lille 3 and FranceVille (Gabon)
+</p>
+</li>
+<li>
+<p>
+<strong>Hamdad Leila (2010-2014).</strong> Title : Functional estimation of density and regression of linear processes with weakly mixing innovations. Defended on 09 of December 2014. Public School of Computer sciences, Algeria
+</p>
+</li>
+<li>
+<p>
+<strong>Camille Ternynck (2011-2014).</strong> Title : Space-functional modeling and applications. De- fended on November 25, 2014. University Lille 3
+</p>
+</li>
+<li>
+<p>
+<strong>Kaid Zoulikha (2009-2012).</strong> Title : On nonparametric estimation of conditional mode for spatially dependent functional variables. Defended on December 09, 2012. Universities Lille 3 (France) and Sidi Bel Abbes, Algeria.
+</p>
+</li>
+<li>
+<p>
+<strong>Ahmedoune Ould Abdi (2007-2010).</strong> Title : Non-parametric spatial prevision via condi- tional mode. Defended on July 26, 2010. University Gaston Berger, Senegal
+</p>
+</li>
+<li>
+<p>
+<strong>Sidi Ali Ould Abdi (2007-2010).</strong> Title : Contribution to non-parametric estimate of conditional quantiles in a spatial context. Defended on July 24, 2010. University Gaston Berger, Senegal
+</p>
+</li>
+</ol>
+
+
+</section>
+ ]]></description>
+  <guid>https://sophiedabo.github.io/CV/innovation/Supervision/Supervision.html</guid>
+  <pubDate>Sun, 11 Jan 2026 11:10:53 GMT</pubDate>
+  <media:content url="https://sophiedabo.github.io/CV/images/supervision.png" medium="image" type="image/png" height="96" width="144"/>
+</item>
+</channel>
+</rss>

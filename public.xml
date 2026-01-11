@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Webpage</title>
+<link>https://sophiedabo.github.io/CV/public.html</link>
+<atom:link href="https://sophiedabo.github.io/CV/public.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.7.32</generator>
+<lastBuildDate>Sun, 11 Jan 2026 11:10:50 GMT</lastBuildDate>
+<item>
+  <title></title>
+  <link>https://sophiedabo.github.io/CV/public/2025-01-03-Awards/Awards.html</link>
+  <description><![CDATA[ 
+<p>◉ <strong>August 2003 :</strong> Young Investigator Award from IMS (Institute of Mathematical Statistics) : IMS LAHA AWARD.</p>
+<p>◉ <strong>From</strong> <strong>September 1999 to August 2002 :</strong> CREST (Center for Research in Economics and statistics) PhD Scholarship.</p>
+<p>◉ <strong>2008 - 2012 :</strong> Doctoral Training and Research Award (PEDR, University of Lille 3).</p>
+<p>◉ <strong>2011 - 2012 :</strong> Erasmus Mundus scholarship.</p>
+<p>◉ <strong>2012 - 2016 :</strong> Scientific Excellence Award (University of Lille 3).</p>
+<p>◉ <strong>2018 - 2021 :</strong> Doctoral Training and Research Award (PEDR, University of Lille)</p>
+<p>◉ <strong>Since January 2017 :</strong> Member of EMS-CDC (European Mathematical Society-Committee of Developing Countries). <a href="https://euromathsoc.org/committee-developing-countries-members">Link</a>.</p>
+<p>◉ <strong>2018 - 2019 :</strong> Vice-chair of the EMS-CDC.</p>
+<p>◉ <strong>2019 - 2022 :</strong> Chair of the EMS-CDC.</p>
+<p>◉ <strong>Since 2018 :</strong> Member of the Executive Scientific Committee of CIMPA.</p>
+<p>◉ <strong>Since 2021 :</strong> Vice-president of Pan-African Scientific Research Council ; 2021-.</p>
+<p>◉ <strong>Since 2021 :</strong> Chair of Career Development Committee of Pan-African Scientific Research Council.2021-.</p>
+<p>◉ <strong>2023 :</strong> Nomination Black Heroes of Mathematics, ICMS, London Mathematical Society, UK.</p>
+<p>◉ <strong>Since 2023 :</strong> Member of Mathematics for Humanity, ICMS, London Mathematical Society, Edinburgh, UK, 2023.</p>
+<p>◉ <strong>2024 - 2027 :</strong> Chair of France-Afrique Network for Mathematics of Sustainable Planet Earth (FANE-MATH-PE).</p>
+
+
+ ]]></description>
+  <guid>https://sophiedabo.github.io/CV/public/2025-01-03-Awards/Awards.html</guid>
+  <pubDate>Sun, 11 Jan 2026 11:10:50 GMT</pubDate>
+  <media:content url="https://sophiedabo.github.io/CV/images/Awards.png" medium="image" type="image/png" height="96" width="144"/>
+</item>
+<item>
+  <title></title>
+  <link>https://sophiedabo.github.io/CV/public/2025-01-02-Interviews/Interview.html</link>
+  <description><![CDATA[ 
+<p>► <strong>FANE-MATH-PE Project</strong>, by CNRS.</p>
+<p>As part of its Multiannual Plan for Collaboration with Africa launched in 2022, the CNRS continues to strengthen its engagement with the African continent by supporting co-designed projects aimed at reinforcing scientific cooperation. This year, eight new innovative projects, spanning a wide range of disciplines and co-led with institutions from eight African countries, have been selected. Among them is the mathematics project <strong>FANE-MATH-PE</strong>, led by researcher <strong>Sophie Dabo</strong>. <a href="https://www.insmi.cnrs.fr/fr/cnrsinfo/cooperation-cnrs-afrique-lancement-dun-nouveau-joint-research-programme-en-mathematiques">Link</a>.</p>
+<p>► <strong>A globe-trotter</strong>, by Clémence Dellenbach.</p>
+<p>She moves through science the way others move through the world, carrying ideas, methods, and human connections across borders and disciplines. Her research is rooted in collaboration and exchange, bringing together applied mathematics, epidemiology, dynamical systems and health data. Shaped by long-standing international partnerships, particularly in Africa, her work reflects a vision of science that is collective, connected and deeply alive. <a href="https://www.youtube.com/watch?v=fj-aQJGXYvc">Link</a>.</p>
+<p>► <strong>Deploying Statistics in Infinite Spaces</strong>, by Inria.</p>
+<p>For over twenty years, Sophie Dabo has developed statistical methods for analyzing complex data through functional data analysis, bridging theory and applications, particularly in health. Trained in Senegal and France, her work spans environmental and spatial data, cancer research and patient trajectories, combining rigorous mathematics with real-world data. She is deeply committed to interdisciplinary and international collaboration, especially with African institutions and to promoting gender equity in mathematics. <a href="https://www.inria.fr/fr/sophie-dabo-statistiques-analyse-donnees">Link</a>.</p>
+
+
+ ]]></description>
+  <guid>https://sophiedabo.github.io/CV/public/2025-01-02-Interviews/Interview.html</guid>
+  <pubDate>Sun, 11 Jan 2026 11:10:50 GMT</pubDate>
+  <media:content url="https://sophiedabo.github.io/CV/images/Interviews.png" medium="image" type="image/png" height="96" width="144"/>
+</item>
+</channel>
+</rss>

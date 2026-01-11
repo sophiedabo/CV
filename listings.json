@@ -1,0 +1,26 @@
+[
+  {
+    "listing": "/innovation.html",
+    "items": [
+      "/innovation/Research/Research.html",
+      "/innovation/Background/background.html",
+      "/innovation/Teaching/Teaching.html",
+      "/innovation/Supervision/Supervision.html"
+    ]
+  },
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/funds/2025-01-01-Project/The_project.html",
+      "/funds/2025-01-02-Activities/activities.html",
+      "/funds/2025-01-03-Next/next.html"
+    ]
+  },
+  {
+    "listing": "/public.html",
+    "items": [
+      "/public/2025-01-03-Awards/Awards.html",
+      "/public/2025-01-02-Interviews/Interview.html"
+    ]
+  }
+]
